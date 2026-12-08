@@ -1,0 +1,20 @@
+{
+  "job_id": "SAMPLE-NORMAL-BOTH",
+  "name": "A4 封面拼版-双端",
+  "source": "examples/source/cover_job.txt",
+  "submitter": "sample-generator",
+  "targets": ["preflight", "proof"],
+  "conversion_seconds": 0.05,
+  "imposition": {
+    "sheets": 2,
+    "columns": 2,
+    "rows": 2,
+    "bleed_mm": 3.0,
+    "paper": "A4 landscape"
+  },
+  "metadata": {
+    "customer": "本地模拟印刷厂",
+    "job_type": "cover",
+    "colors": "CMYK"
+  }
+}

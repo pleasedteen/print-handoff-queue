@@ -1,0 +1,20 @@
+{
+  "job_id": "SAMPLE-PREFLIGHT-ONLY",
+  "name": "内页预检-only",
+  "source": "examples/source/inner_pages.txt",
+  "submitter": "sample-generator",
+  "targets": ["preflight"],
+  "conversion_seconds": 0.05,
+  "imposition": {
+    "sheets": 1,
+    "columns": 2,
+    "rows": 3,
+    "bleed_mm": 2.0,
+    "paper": "A4"
+  },
+  "metadata": {
+    "customer": "本地模拟印刷厂",
+    "job_type": "inner-pages",
+    "colors": "CMYK"
+  }
+}

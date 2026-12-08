@@ -1,0 +1,20 @@
+{
+  "job_id": "SAMPLE-PROOF-ONLY",
+  "name": "封面打样-only",
+  "source": "examples/source/cover_job.txt",
+  "submitter": "sample-generator",
+  "targets": ["proof"],
+  "conversion_seconds": 0.05,
+  "imposition": {
+    "sheets": 1,
+    "columns": 1,
+    "rows": 1,
+    "bleed_mm": 5.0,
+    "paper": "A3"
+  },
+  "metadata": {
+    "customer": "本地模拟印刷厂",
+    "job_type": "proof",
+    "colors": "CMYK"
+  }
+}
